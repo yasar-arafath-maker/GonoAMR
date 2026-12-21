@@ -1,0 +1,75 @@
+{
+  "split_type": "random",
+  "sizes": {
+    "train": 3933,
+    "val": 844,
+    "test": 843,
+    "total": 5620
+  },
+  "duplicate_isolate_id_overlap": 0,
+  "duplicate_sample_accession_overlap": 0,
+  "lineage_group_overlap": 0,
+  "year_ranges": {
+    "train": "2013-2024",
+    "val": "2013-2024",
+    "test": "2013-2024"
+  },
+  "temporal_strictly_ordered": null,
+  "leakage_free": true,
+  "class_distribution": {
+    "train": {
+      "ceftriaxone": {
+        "R": 147,
+        "S": 3786,
+        "usable": 3933
+      },
+      "azithromycin": {
+        "R": 277,
+        "S": 3259,
+        "usable": 3536
+      },
+      "ciprofloxacin": {
+        "R": 1793,
+        "S": 1726,
+        "usable": 3519
+      }
+    },
+    "val": {
+      "ceftriaxone": {
+        "R": 31,
+        "S": 813,
+        "usable": 844
+      },
+      "azithromycin": {
+        "R": 56,
+        "S": 713,
+        "usable": 769
+      },
+      "ciprofloxacin": {
+        "R": 415,
+        "S": 347,
+        "usable": 762
+      }
+    },
+    "test": {
+      "ceftriaxone": {
+        "R": 34,
+        "S": 809,
+        "usable": 843
+      },
+      "azithromycin": {
+        "R": 53,
+        "S": 697,
+        "usable": 750
+      },
+      "ciprofloxacin": {
+        "R": 397,
+        "S": 348,
+        "usable": 745
+      }
+    }
+  },
+  "excluded_missing_split_key": 0,
+  "note": "Grouped by sample_accession/isolate_id (70/15/15). Baseline random split (expect optimistic scores due to clonal lineages).",
+  "seed": 42
+}

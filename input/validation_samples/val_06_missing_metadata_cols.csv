@@ -1,0 +1,3 @@
+sample_code,country,note
+SYN_BAD_01,NA,Missing isolate_id and AST columns
+SYN_BAD_02,NA,Schema failure test

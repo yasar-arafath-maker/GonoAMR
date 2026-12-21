@@ -1,0 +1,303 @@
+{
+  "PRJDB6496": {
+    "file": "raw/ena/PRJDB6496_read_run.tsv",
+    "run_rows": 206,
+    "unique_runs": 206,
+    "unique_samples": 206,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2015-2015",
+    "top_countries": [
+      [
+        "Japan",
+        206
+      ]
+    ]
+  },
+  "PRJEB17738": {
+    "file": "raw/ena/PRJEB17738_read_run.tsv",
+    "run_rows": 94,
+    "unique_runs": 94,
+    "unique_samples": 94,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2006-2014",
+    "top_countries": [
+      [
+        "Australia",
+        94
+      ]
+    ]
+  },
+  "PRJEB2999": {
+    "file": "raw/ena/PRJEB2999_read_run.tsv",
+    "run_rows": 196,
+    "unique_runs": 196,
+    "unique_samples": 192,
+    "samples_with_multiple_runs": 4,
+    "extra_duplicate_runs": 4,
+    "year_range": "2009-2010",
+    "top_countries": [
+      [
+        "USA",
+        186
+      ]
+    ]
+  },
+  "PRJEB34068": {
+    "file": "raw/ena/PRJEB34068_read_run.tsv",
+    "run_rows": 2374,
+    "unique_runs": 2374,
+    "unique_samples": 2374,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "missing_in_ENA_read_run",
+    "top_countries": []
+  },
+  "PRJEB58139": {
+    "file": "raw/ena/PRJEB58139_read_run.tsv",
+    "run_rows": 1932,
+    "unique_runs": 1932,
+    "unique_samples": 1932,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "missing_in_ENA_read_run",
+    "top_countries": []
+  },
+  "PRJEB9227": {
+    "file": "raw/ena/PRJEB9227_read_run.tsv",
+    "run_rows": 1097,
+    "unique_runs": 1097,
+    "unique_samples": 1097,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "missing_in_ENA_read_run",
+    "top_countries": []
+  },
+  "PRJNA317462": {
+    "file": "raw/ena/PRJNA317462_read_run.tsv",
+    "run_rows": 32209,
+    "unique_runs": 32209,
+    "unique_samples": 30919,
+    "samples_with_multiple_runs": 1193,
+    "extra_duplicate_runs": 1290,
+    "year_range": "2001-2025",
+    "top_countries": [
+      [
+        "USA",
+        29352
+      ]
+    ]
+  },
+  "PRJEB45627": {
+    "file": "raw/ena/ngono_cro/PRJEB45627_read_run.tsv",
+    "run_rows": 14,
+    "unique_runs": 14,
+    "unique_samples": 14,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2019-2020",
+    "top_countries": [
+      [
+        "Viet Nam",
+        14
+      ]
+    ]
+  },
+  "PRJEB57389": {
+    "file": "raw/ena/ngono_cro/PRJEB57389_read_run.tsv",
+    "run_rows": 10,
+    "unique_runs": 10,
+    "unique_samples": 10,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2021-2022",
+    "top_countries": [
+      [
+        "United Kingdom",
+        10
+      ]
+    ]
+  },
+  "PRJEB76977": {
+    "file": "raw/ena/ngono_cro/PRJEB76977_read_run.tsv",
+    "run_rows": 17,
+    "unique_runs": 17,
+    "unique_samples": 17,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2017-2024",
+    "top_countries": [
+      [
+        "United Kingdom",
+        17
+      ]
+    ]
+  },
+  "PRJNA1067895": {
+    "file": "raw/ena/ngono_cro/PRJNA1067895_read_run.tsv",
+    "run_rows": 58,
+    "unique_runs": 58,
+    "unique_samples": 29,
+    "samples_with_multiple_runs": 29,
+    "extra_duplicate_runs": 29,
+    "year_range": "2023-2024",
+    "top_countries": [
+      [
+        "Sweden",
+        58
+      ]
+    ]
+  },
+  "PRJNA1161034": {
+    "file": "raw/ena/ngono_cro/PRJNA1161034_read_run.tsv",
+    "run_rows": 95,
+    "unique_runs": 95,
+    "unique_samples": 95,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2023-2024",
+    "top_countries": [
+      [
+        "Viet Nam",
+        95
+      ]
+    ]
+  },
+  "PRJNA1189294": {
+    "file": "raw/ena/ngono_cro/PRJNA1189294_read_run.tsv",
+    "run_rows": 20,
+    "unique_runs": 20,
+    "unique_samples": 20,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2019-2022",
+    "top_countries": [
+      [
+        "Cambodia",
+        20
+      ]
+    ]
+  },
+  "PRJNA560592": {
+    "file": "raw/ena/ngono_cro/PRJNA560592_read_run.tsv",
+    "run_rows": 721,
+    "unique_runs": 721,
+    "unique_samples": 711,
+    "samples_with_multiple_runs": 10,
+    "extra_duplicate_runs": 10,
+    "year_range": "2017-2020",
+    "top_countries": [
+      [
+        "China",
+        721
+      ]
+    ]
+  },
+  "PRJNA577446": {
+    "file": "raw/ena/ngono_cro/PRJNA577446_read_run.tsv",
+    "run_rows": 4,
+    "unique_runs": 4,
+    "unique_samples": 4,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2018-2018",
+    "top_countries": [
+      [
+        "China",
+        4
+      ]
+    ]
+  },
+  "PRJNA776899": {
+    "file": "raw/ena/ngono_cro/PRJNA776899_read_run.tsv",
+    "run_rows": 457,
+    "unique_runs": 457,
+    "unique_samples": 457,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2004-2019",
+    "top_countries": [
+      [
+        "Hong Kong",
+        212
+      ],
+      [
+        "Viet Nam",
+        119
+      ],
+      [
+        "South Africa",
+        53
+      ],
+      [
+        "Canada",
+        42
+      ],
+      [
+        "Dominican Republic",
+        31
+      ]
+    ]
+  },
+  "PRJNA778600": {
+    "file": "raw/ena/ngono_cro/PRJNA778600_read_run.tsv",
+    "run_rows": 6,
+    "unique_runs": 6,
+    "unique_samples": 6,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2017-2019",
+    "top_countries": [
+      [
+        "China",
+        6
+      ]
+    ]
+  },
+  "PRJNA874857": {
+    "file": "raw/ena/ngono_cro/PRJNA874857_read_run.tsv",
+    "run_rows": 5,
+    "unique_runs": 5,
+    "unique_samples": 5,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2016-2019",
+    "top_countries": [
+      [
+        "China",
+        5
+      ]
+    ]
+  },
+  "PRJNA909328": {
+    "file": "raw/ena/ngono_cro/PRJNA909328_read_run.tsv",
+    "run_rows": 147,
+    "unique_runs": 147,
+    "unique_samples": 147,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2022-2022",
+    "top_countries": [
+      [
+        "Cambodia",
+        147
+      ]
+    ]
+  },
+  "PRJNA957547": {
+    "file": "raw/ena/ngono_cro/PRJNA957547_read_run.tsv",
+    "run_rows": 12,
+    "unique_runs": 12,
+    "unique_samples": 12,
+    "samples_with_multiple_runs": 0,
+    "extra_duplicate_runs": 0,
+    "year_range": "2021-2021",
+    "top_countries": [
+      [
+        "China",
+        12
+      ]
+    ]
+  }
+}

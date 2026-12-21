@@ -1,0 +1,1264 @@
+{
+  "generated_at_utc": "2026-12-20T17:13:08.444110+00:00",
+  "raw_files_count": 55,
+  "sensityper_2026": {
+    "moesm3_total_isolates": 13702,
+    "moesm3_accession_rows": 32
+  },
+  "overlap": {
+    "bioproject_match_matrix": {
+      "PRJNA317462": {
+        "ena_runs": 32209,
+        "track_a_amrgen": 0,
+        "track_b_gradlab": 4169,
+        "yahara2021": 0
+      },
+      "PRJDB6496": {
+        "ena_runs": 206,
+        "track_a_amrgen": 0,
+        "track_b_gradlab": 0,
+        "yahara2021": 115
+      },
+      "PRJEB34068": {
+        "ena_runs": 2374,
+        "track_a_amrgen": 2374,
+        "track_b_gradlab": 0,
+        "yahara2021": 0
+      },
+      "PRJEB17738": {
+        "ena_runs": 94,
+        "track_a_amrgen": 0,
+        "track_b_gradlab": 0,
+        "yahara2021": 10
+      },
+      "PRJEB2999": {
+        "ena_runs": 196,
+        "track_a_amrgen": 0,
+        "track_b_gradlab": 182,
+        "yahara2021": 108
+      },
+      "PRJEB9227": {
+        "ena_runs": 1097,
+        "track_a_amrgen": 1054,
+        "track_b_gradlab": 0,
+        "yahara2021": 213
+      },
+      "PRJEB58139": {
+        "ena_runs": 1932,
+        "track_a_amrgen": 1932,
+        "track_b_gradlab": 0,
+        "yahara2021": 0
+      }
+    },
+    "track_a_vs_track_b_overlap": 0,
+    "yahara2021_vs_tracks": {
+      "yahara_total": 1260,
+      "overlap_track_a": 212,
+      "overlap_track_b": 449
+    }
+  },
+  "track_a_amrgen": {
+    "track": "Track A (Primary, AMRFinderPlus-Native)",
+    "output_dir": "processed/amrgen_amrfp",
+    "genotype_caller": "AMRFinderPlus v4.0.23 (DB 2025-03-25.1)",
+    "feature_count": 70,
+    "total_deduplicated_isolates": 5620,
+    "isolates_with_amrfp_hits": 5444,
+    "eurogasp_amrfp_negative_wt_retained": 175,
+    "ngono_cro_only_zero_hit_rows": 1,
+    "ngono_cro_only_zero_hit_ids": [
+      "WHO_F"
+    ],
+    "who_2024_alias_rows_resolved": 361,
+    "overlap_eurogasp_vs_ngono_cro": 1932,
+    "overlap_cro_mic_mismatches": 0,
+    "duplicate_sample_accessions_dropped": 0,
+    "bioproject_counts": [
+      [
+        "PRJEB34068",
+        2374
+      ],
+      [
+        "PRJEB58139",
+        1932
+      ],
+      [
+        "PRJEB9227",
+        1054
+      ],
+      [
+        "PRJNA1161034",
+        93
+      ],
+      [
+        "PRJNA560592",
+        41
+      ],
+      [
+        "unmapped_reference",
+        30
+      ],
+      [
+        "PRJNA909328",
+        29
+      ],
+      [
+        "PRJEB76977",
+        17
+      ],
+      [
+        "PRJNA957547",
+        12
+      ],
+      [
+        "PRJEB45627",
+        11
+      ],
+      [
+        "PRJEB57389",
+        8
+      ],
+      [
+        "PRJNA776899",
+        7
+      ],
+      [
+        "PRJNA577446",
+        4
+      ],
+      [
+        "PRJNA778600",
+        3
+      ],
+      [
+        "PRJNA874857",
+        2
+      ],
+      [
+        "",
+        2
+      ],
+      [
+        "PRJNA1189294",
+        1
+      ]
+    ],
+    "year_counts": [
+      [
+        "2013",
+        1054
+      ],
+      [
+        "2017",
+        6
+      ],
+      [
+        "2018",
+        2381
+      ],
+      [
+        "2019",
+        24
+      ],
+      [
+        "2020",
+        1967
+      ],
+      [
+        "2021",
+        14
+      ],
+      [
+        "2022",
+        8
+      ],
+      [
+        "2023",
+        66
+      ],
+      [
+        "2024",
+        39
+      ],
+      [
+        "missing",
+        61
+      ]
+    ],
+    "lineage_source_counts": [
+      [
+        "amr_backbone_profile_proxy",
+        3217
+      ],
+      [
+        "ngono_cro_penA_allele_proxy",
+        2191
+      ],
+      [
+        "Yahara2021_TableS1_ST1901",
+        212
+      ]
+    ],
+    "ast_audit_all_rows": {
+      "ceftriaxone": {
+        "eucast_cutoff_r_gt_mg_L": 0.125,
+        "R": 212,
+        "S": 5408,
+        "usable_total": 5620,
+        "minority_class": "R",
+        "minority_count": 212,
+        "resistant_pct": 3.77,
+        "missing_or_unparseable_mic": 0,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [
+          [
+            ">0.5",
+            11
+          ],
+          [
+            "\u22650.5",
+            4
+          ],
+          [
+            "<0.002",
+            3
+          ],
+          [
+            ">2",
+            1
+          ],
+          [
+            "\u22651",
+            1
+          ]
+        ],
+        "sensitivity_breakpoints": {
+          "eucast_0.125": {
+            "cutoff_mg_L": 0.125,
+            "R": 212,
+            "S": 5408,
+            "NA": 0
+          },
+          "clsi_ds_0.25": {
+            "cutoff_mg_L": 0.25,
+            "R": 148,
+            "S": 5472,
+            "NA": 0
+          }
+        }
+      },
+      "azithromycin": {
+        "eucast_cutoff_r_gt_mg_L": 1.0,
+        "R": 386,
+        "S": 4669,
+        "usable_total": 5055,
+        "minority_class": "R",
+        "minority_count": 386,
+        "resistant_pct": 7.64,
+        "missing_or_unparseable_mic": 565,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [],
+        "sensitivity_breakpoints": {
+          "eucast_ecoff_1.0": {
+            "cutoff_mg_L": 1.0,
+            "R": 386,
+            "S": 4669,
+            "NA": 565
+          }
+        }
+      },
+      "ciprofloxacin": {
+        "eucast_cutoff_r_gt_mg_L": 0.06,
+        "R": 2605,
+        "S": 2421,
+        "usable_total": 5026,
+        "minority_class": "S",
+        "minority_count": 2421,
+        "resistant_pct": 51.83,
+        "missing_or_unparseable_mic": 594,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [
+          [
+            "<0.002",
+            1
+          ]
+        ],
+        "sensitivity_breakpoints": {
+          "eucast_strict_0.06": {
+            "cutoff_mg_L": 0.06,
+            "R": 2605,
+            "S": 2421,
+            "NA": 594
+          },
+          "etest_round_0.064": {
+            "cutoff_mg_L": 0.064,
+            "R": 2603,
+            "S": 2423,
+            "NA": 594
+          },
+          "clsi_r_0.5": {
+            "cutoff_mg_L": 0.5,
+            "R": 2337,
+            "S": 2689,
+            "NA": 594
+          }
+        },
+        "borderline_etest_0_064_count": 2
+      }
+    },
+    "ast_audit_amrfp_hits_only": {
+      "ceftriaxone": {
+        "eucast_cutoff_r_gt_mg_L": 0.125,
+        "R": 212,
+        "S": 5232,
+        "usable_total": 5444,
+        "minority_class": "R",
+        "minority_count": 212,
+        "resistant_pct": 3.89,
+        "missing_or_unparseable_mic": 0,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [
+          [
+            ">0.5",
+            11
+          ],
+          [
+            "\u22650.5",
+            4
+          ],
+          [
+            "<0.002",
+            2
+          ],
+          [
+            ">2",
+            1
+          ],
+          [
+            "\u22651",
+            1
+          ]
+        ],
+        "sensitivity_breakpoints": {
+          "eucast_0.125": {
+            "cutoff_mg_L": 0.125,
+            "R": 212,
+            "S": 5232,
+            "NA": 0
+          },
+          "clsi_ds_0.25": {
+            "cutoff_mg_L": 0.25,
+            "R": 148,
+            "S": 5296,
+            "NA": 0
+          }
+        }
+      },
+      "azithromycin": {
+        "eucast_cutoff_r_gt_mg_L": 1.0,
+        "R": 386,
+        "S": 4510,
+        "usable_total": 4896,
+        "minority_class": "R",
+        "minority_count": 386,
+        "resistant_pct": 7.88,
+        "missing_or_unparseable_mic": 548,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [],
+        "sensitivity_breakpoints": {
+          "eucast_ecoff_1.0": {
+            "cutoff_mg_L": 1.0,
+            "R": 386,
+            "S": 4510,
+            "NA": 548
+          }
+        }
+      },
+      "ciprofloxacin": {
+        "eucast_cutoff_r_gt_mg_L": 0.06,
+        "R": 2605,
+        "S": 2262,
+        "usable_total": 4867,
+        "minority_class": "S",
+        "minority_count": 2262,
+        "resistant_pct": 53.52,
+        "missing_or_unparseable_mic": 577,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [
+          [
+            "<0.002",
+            1
+          ]
+        ],
+        "sensitivity_breakpoints": {
+          "eucast_strict_0.06": {
+            "cutoff_mg_L": 0.06,
+            "R": 2605,
+            "S": 2262,
+            "NA": 577
+          },
+          "etest_round_0.064": {
+            "cutoff_mg_L": 0.064,
+            "R": 2603,
+            "S": 2264,
+            "NA": 577
+          },
+          "clsi_r_0.5": {
+            "cutoff_mg_L": 0.5,
+            "R": 2337,
+            "S": 2530,
+            "NA": 577
+          }
+        },
+        "borderline_etest_0_064_count": 2
+      }
+    },
+    "splits": {
+      "random": {
+        "split_type": "random",
+        "sizes": {
+          "train": 3933,
+          "val": 844,
+          "test": 843,
+          "total": 5620
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2013-2024",
+          "val": "2013-2024",
+          "test": "2013-2024"
+        },
+        "temporal_strictly_ordered": null,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 147,
+              "S": 3786,
+              "usable": 3933
+            },
+            "azithromycin": {
+              "R": 277,
+              "S": 3259,
+              "usable": 3536
+            },
+            "ciprofloxacin": {
+              "R": 1793,
+              "S": 1726,
+              "usable": 3519
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 31,
+              "S": 813,
+              "usable": 844
+            },
+            "azithromycin": {
+              "R": 56,
+              "S": 713,
+              "usable": 769
+            },
+            "ciprofloxacin": {
+              "R": 415,
+              "S": 347,
+              "usable": 762
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 34,
+              "S": 809,
+              "usable": 843
+            },
+            "azithromycin": {
+              "R": 53,
+              "S": 697,
+              "usable": 750
+            },
+            "ciprofloxacin": {
+              "R": 397,
+              "S": 348,
+              "usable": 745
+            }
+          }
+        },
+        "excluded_missing_split_key": 0,
+        "note": "Grouped by sample_accession/isolate_id (70/15/15). Baseline random split (expect optimistic scores due to clonal lineages).",
+        "seed": 42
+      },
+      "lineage_held_out": {
+        "split_type": "lineage_held_out",
+        "sizes": {
+          "train": 3934,
+          "val": 843,
+          "test": 843,
+          "total": 5620
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2013-2024",
+          "val": "2013-2024",
+          "test": "2013-2023"
+        },
+        "temporal_strictly_ordered": null,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 204,
+              "S": 3730,
+              "usable": 3934
+            },
+            "azithromycin": {
+              "R": 347,
+              "S": 3134,
+              "usable": 3481
+            },
+            "ciprofloxacin": {
+              "R": 1845,
+              "S": 1608,
+              "usable": 3453
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 4,
+              "S": 839,
+              "usable": 843
+            },
+            "azithromycin": {
+              "R": 19,
+              "S": 766,
+              "usable": 785
+            },
+            "ciprofloxacin": {
+              "R": 207,
+              "S": 579,
+              "usable": 786
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 4,
+              "S": 839,
+              "usable": 843
+            },
+            "azithromycin": {
+              "R": 20,
+              "S": 769,
+              "usable": 789
+            },
+            "ciprofloxacin": {
+              "R": 553,
+              "S": 234,
+              "usable": 787
+            }
+          }
+        },
+        "excluded_missing_split_key": 0,
+        "note": "Whole lineage groups held out strictly disjoint across train/val/test.",
+        "seed": 42
+      },
+      "temporal": {
+        "split_type": "temporal",
+        "sizes": {
+          "train": 1054,
+          "val": 2374,
+          "test": 1932,
+          "total": 5360
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2013-2013",
+          "val": "2018-2018",
+          "test": "2020-2020"
+        },
+        "temporal_strictly_ordered": true,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 0,
+              "S": 1054,
+              "usable": 1054
+            },
+            "azithromycin": {
+              "R": 15,
+              "S": 733,
+              "usable": 748
+            },
+            "ciprofloxacin": {
+              "R": 341,
+              "S": 379,
+              "usable": 720
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 1,
+              "S": 2373,
+              "usable": 2374
+            },
+            "azithromycin": {
+              "R": 190,
+              "S": 2184,
+              "usable": 2374
+            },
+            "ciprofloxacin": {
+              "R": 1144,
+              "S": 1229,
+              "usable": 2373
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 1,
+              "S": 1931,
+              "usable": 1932
+            },
+            "azithromycin": {
+              "R": 181,
+              "S": 1751,
+              "usable": 1932
+            },
+            "ciprofloxacin": {
+              "R": 1120,
+              "S": 812,
+              "usable": 1932
+            }
+          }
+        },
+        "excluded_missing_split_key": 0,
+        "note": "Euro-GASP multi-drug forward-time split: train=2013 (PRJEB9227), val=2018 (PRJEB34068), test=2020 (PRJEB58139).",
+        "seed": 42
+      },
+      "temporal_cro_2021_2024": {
+        "split_type": "temporal",
+        "sizes": {
+          "train": 3441,
+          "val": 1991,
+          "test": 127,
+          "total": 5559
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2013-2018",
+          "val": "2019-2020",
+          "test": "2021-2024"
+        },
+        "temporal_strictly_ordered": true,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 14,
+              "S": 3427,
+              "usable": 3441
+            },
+            "azithromycin": {
+              "R": 205,
+              "S": 2917,
+              "usable": 3122
+            },
+            "ciprofloxacin": {
+              "R": 1485,
+              "S": 1608,
+              "usable": 3093
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 53,
+              "S": 1938,
+              "usable": 1991
+            },
+            "azithromycin": {
+              "R": 181,
+              "S": 1751,
+              "usable": 1932
+            },
+            "ciprofloxacin": {
+              "R": 1120,
+              "S": 812,
+              "usable": 1932
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 115,
+              "S": 12,
+              "usable": 127
+            },
+            "azithromycin": {
+              "R": 0,
+              "S": 0,
+              "usable": 0
+            },
+            "ciprofloxacin": {
+              "R": 0,
+              "S": 0,
+              "usable": 0
+            }
+          }
+        },
+        "excluded_missing_split_key": 61,
+        "note": "CRO-only forward-time split: train<=2018, val=2019-2020, test=2021-2024 (heavily R-enriched ngono_cro cohort; AZM/CIP NA in test).",
+        "seed": 42
+      }
+    },
+    "training_readiness": {
+      "ceftriaxone": {
+        "track": "Track A: AMRgen AMRFinderPlus v4.0.23",
+        "status": "READY_WITH_CAUTION",
+        "usable": 5620,
+        "R": 212,
+        "S": 5408,
+        "minority_class": "R",
+        "minority_count": 212,
+        "resistant_pct": 3.77,
+        "per_split_gates": {
+          "random": {
+            "gate": "READY",
+            "train_R_S": "147/3786",
+            "val_R_S": "31/813",
+            "test_R_S": "34/809"
+          },
+          "lineage_held_out": {
+            "gate": "STOP",
+            "train_R_S": "204/3730",
+            "val_R_S": "4/839",
+            "test_R_S": "4/839"
+          },
+          "temporal_cro_2021_2024": {
+            "gate": "STOP",
+            "train_R_S": "14/3427",
+            "val_R_S": "53/1938",
+            "test_R_S": "115/12"
+          }
+        },
+        "reason": "5620 usable isolates (212 R / 5408 S, 3.77% R). Per-split gates: random=READY, lineage_held_out=STOP, temporal_cro_2021_2024=STOP. Classical baselines & regularized deep models are viable on passing splits; interpret STOP/CAUTION splits honestly (clonal/temporal rarity)."
+      },
+      "azithromycin": {
+        "track": "Track A: AMRgen AMRFinderPlus v4.0.23",
+        "status": "READY_WITH_CAUTION",
+        "usable": 5055,
+        "R": 386,
+        "S": 4669,
+        "minority_class": "R",
+        "minority_count": 386,
+        "resistant_pct": 7.64,
+        "per_split_gates": {
+          "random": {
+            "gate": "READY",
+            "train_R_S": "277/3259",
+            "val_R_S": "56/713",
+            "test_R_S": "53/697"
+          },
+          "lineage_held_out": {
+            "gate": "CAUTION",
+            "train_R_S": "347/3134",
+            "val_R_S": "19/766",
+            "test_R_S": "20/769"
+          },
+          "temporal": {
+            "gate": "STOP",
+            "train_R_S": "15/733",
+            "val_R_S": "190/2184",
+            "test_R_S": "181/1751"
+          }
+        },
+        "reason": "5055 usable isolates (386 R / 4669 S, 7.64% R). Per-split gates: random=READY, lineage_held_out=CAUTION, temporal=STOP. Classical baselines & regularized deep models are viable on passing splits; interpret STOP/CAUTION splits honestly (clonal/temporal rarity)."
+      },
+      "ciprofloxacin": {
+        "track": "Track A: AMRgen AMRFinderPlus v4.0.23",
+        "status": "READY",
+        "usable": 5026,
+        "R": 2605,
+        "S": 2421,
+        "minority_class": "S",
+        "minority_count": 2421,
+        "resistant_pct": 51.83,
+        "per_split_gates": {
+          "random": {
+            "gate": "READY",
+            "train_R_S": "1793/1726",
+            "val_R_S": "415/347",
+            "test_R_S": "397/348"
+          },
+          "lineage_held_out": {
+            "gate": "READY",
+            "train_R_S": "1845/1608",
+            "val_R_S": "207/579",
+            "test_R_S": "553/234"
+          },
+          "temporal": {
+            "gate": "READY",
+            "train_R_S": "341/379",
+            "val_R_S": "1144/1229",
+            "test_R_S": "1120/812"
+          }
+        },
+        "reason": "5026 usable isolates (2605 R / 2421 S, 51.83% R). All three splits pass (random=READY, lineage_held_out=READY, temporal=READY). Well-powered for all 5 model families (RF, XGBoost, Transformer, GNN, Hybrid)."
+      }
+    }
+  },
+  "track_b_gradlab": {
+    "track": "Track B (Secondary, Grad Lab Custom Caller \u2014 NOT mixed with AMRFinderPlus)",
+    "output_dir": "processed/gradlab_us_gisp",
+    "genotype_caller": "gradlab_custom_pipeline (Snakemake alleles/indels/rRNA/penA/mtr)",
+    "feature_count": 133,
+    "total_deduplicated_isolates": 5348,
+    "matched_with_geno_features": 5347,
+    "duplicate_accessions_dropped": 0,
+    "duplicate_sample_accessions_dropped": 0,
+    "study_counts": [
+      [
+        "Reimche2023",
+        1710
+      ],
+      [
+        "Reimche2021",
+        1479
+      ],
+      [
+        "Grad2014_2016",
+        1100
+      ],
+      [
+        "Thomas2019",
+        649
+      ],
+      [
+        "Gernert2020",
+        410
+      ]
+    ],
+    "bioproject_counts": [
+      [
+        "PRJNA317462",
+        4169
+      ],
+      [
+        "not_in_7_ena_tables",
+        997
+      ],
+      [
+        "PRJEB2999",
+        182
+      ]
+    ],
+    "year_range": "2000-2019",
+    "ast_audit_all_rows": {
+      "ceftriaxone": {
+        "eucast_cutoff_r_gt_mg_L": 0.125,
+        "R": 12,
+        "S": 5336,
+        "usable_total": 5348,
+        "minority_class": "R",
+        "minority_count": 12,
+        "resistant_pct": 0.22,
+        "missing_or_unparseable_mic": 0,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [],
+        "sensitivity_breakpoints": {
+          "eucast_0.125": {
+            "cutoff_mg_L": 0.125,
+            "R": 12,
+            "S": 5336,
+            "NA": 0
+          },
+          "clsi_ds_0.25": {
+            "cutoff_mg_L": 0.25,
+            "R": 3,
+            "S": 5345,
+            "NA": 0
+          }
+        }
+      },
+      "azithromycin": {
+        "eucast_cutoff_r_gt_mg_L": 1.0,
+        "R": 717,
+        "S": 4631,
+        "usable_total": 5348,
+        "minority_class": "R",
+        "minority_count": 717,
+        "resistant_pct": 13.41,
+        "missing_or_unparseable_mic": 0,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [],
+        "sensitivity_breakpoints": {
+          "eucast_ecoff_1.0": {
+            "cutoff_mg_L": 1.0,
+            "R": 717,
+            "S": 4631,
+            "NA": 0
+          }
+        }
+      },
+      "ciprofloxacin": {
+        "eucast_cutoff_r_gt_mg_L": 0.06,
+        "R": 1894,
+        "S": 2805,
+        "usable_total": 4699,
+        "minority_class": "R",
+        "minority_count": 1894,
+        "resistant_pct": 40.31,
+        "missing_or_unparseable_mic": 649,
+        "ambiguous_censored_mic": 0,
+        "censored_mic_strings_top10": [],
+        "sensitivity_breakpoints": {
+          "eucast_strict_0.06": {
+            "cutoff_mg_L": 0.06,
+            "R": 1894,
+            "S": 2805,
+            "NA": 649
+          },
+          "etest_round_0.064": {
+            "cutoff_mg_L": 0.064,
+            "R": 1894,
+            "S": 2805,
+            "NA": 649
+          },
+          "clsi_r_0.5": {
+            "cutoff_mg_L": 0.5,
+            "R": 1828,
+            "S": 2871,
+            "NA": 649
+          }
+        },
+        "borderline_etest_0_064_count": 0
+      }
+    },
+    "splits": {
+      "random": {
+        "split_type": "random",
+        "sizes": {
+          "train": 3743,
+          "val": 802,
+          "test": 803,
+          "total": 5348
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2000-2019",
+          "val": "2000-2019",
+          "test": "2000-2019"
+        },
+        "temporal_strictly_ordered": null,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 10,
+              "S": 3733,
+              "usable": 3743
+            },
+            "azithromycin": {
+              "R": 517,
+              "S": 3226,
+              "usable": 3743
+            },
+            "ciprofloxacin": {
+              "R": 1311,
+              "S": 1963,
+              "usable": 3274
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 0,
+              "S": 802,
+              "usable": 802
+            },
+            "azithromycin": {
+              "R": 100,
+              "S": 702,
+              "usable": 802
+            },
+            "ciprofloxacin": {
+              "R": 285,
+              "S": 415,
+              "usable": 700
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 2,
+              "S": 801,
+              "usable": 803
+            },
+            "azithromycin": {
+              "R": 100,
+              "S": 703,
+              "usable": 803
+            },
+            "ciprofloxacin": {
+              "R": 298,
+              "S": 427,
+              "usable": 725
+            }
+          }
+        },
+        "excluded_missing_split_key": 0,
+        "note": "Grouped by sample_accession/isolate_id (70/15/15). Baseline random split (expect optimistic scores due to clonal lineages).",
+        "seed": 42
+      },
+      "lineage_held_out": {
+        "split_type": "lineage_held_out",
+        "sizes": {
+          "train": 397,
+          "val": 26,
+          "test": 26,
+          "total": 449
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2002-2013",
+          "val": "2003-2013",
+          "test": "2004-2013"
+        },
+        "temporal_strictly_ordered": null,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 5,
+              "S": 392,
+              "usable": 397
+            },
+            "azithromycin": {
+              "R": 17,
+              "S": 380,
+              "usable": 397
+            },
+            "ciprofloxacin": {
+              "R": 397,
+              "S": 0,
+              "usable": 397
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 1,
+              "S": 25,
+              "usable": 26
+            },
+            "azithromycin": {
+              "R": 3,
+              "S": 23,
+              "usable": 26
+            },
+            "ciprofloxacin": {
+              "R": 26,
+              "S": 0,
+              "usable": 26
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 0,
+              "S": 26,
+              "usable": 26
+            },
+            "azithromycin": {
+              "R": 0,
+              "S": 26,
+              "usable": 26
+            },
+            "ciprofloxacin": {
+              "R": 26,
+              "S": 0,
+              "usable": 26
+            }
+          }
+        },
+        "excluded_missing_split_key": 4899,
+        "note": "Whole lineage groups held out strictly disjoint across train/val/test.",
+        "seed": 42
+      },
+      "temporal": {
+        "split_type": "temporal",
+        "sizes": {
+          "train": 2159,
+          "val": 1479,
+          "test": 1710,
+          "total": 5348
+        },
+        "duplicate_isolate_id_overlap": 0,
+        "duplicate_sample_accession_overlap": 0,
+        "lineage_group_overlap": 0,
+        "year_ranges": {
+          "train": "2000-2017",
+          "val": "2018-2018",
+          "test": "2019-2019"
+        },
+        "temporal_strictly_ordered": true,
+        "leakage_free": true,
+        "class_distribution": {
+          "train": {
+            "ceftriaxone": {
+              "R": 11,
+              "S": 2148,
+              "usable": 2159
+            },
+            "azithromycin": {
+              "R": 550,
+              "S": 1609,
+              "usable": 2159
+            },
+            "ciprofloxacin": {
+              "R": 740,
+              "S": 770,
+              "usable": 1510
+            }
+          },
+          "val": {
+            "ceftriaxone": {
+              "R": 0,
+              "S": 1479,
+              "usable": 1479
+            },
+            "azithromycin": {
+              "R": 66,
+              "S": 1413,
+              "usable": 1479
+            },
+            "ciprofloxacin": {
+              "R": 510,
+              "S": 969,
+              "usable": 1479
+            }
+          },
+          "test": {
+            "ceftriaxone": {
+              "R": 1,
+              "S": 1709,
+              "usable": 1710
+            },
+            "azithromycin": {
+              "R": 101,
+              "S": 1609,
+              "usable": 1710
+            },
+            "ciprofloxacin": {
+              "R": 644,
+              "S": 1066,
+              "usable": 1710
+            }
+          }
+        },
+        "excluded_missing_split_key": 0,
+        "note": "Strict forward-time split: train <= 2017, val 2018..2018, test > 2018.",
+        "seed": 42
+      }
+    },
+    "training_readiness": {
+      "ceftriaxone": {
+        "track": "Track B: Grad Lab US GISP (custom caller)",
+        "status": "STOP_INSUFFICIENT_MINORITY_CLASS",
+        "usable": 5348,
+        "R": 12,
+        "S": 5336,
+        "minority_class": "R",
+        "minority_count": 12,
+        "resistant_pct": 0.22,
+        "per_split_gates": {
+          "random": {
+            "gate": "STOP",
+            "train_R_S": "10/3733",
+            "val_R_S": "0/802",
+            "test_R_S": "2/801"
+          },
+          "lineage_held_out": {
+            "gate": "STOP",
+            "train_R_S": "5/392",
+            "val_R_S": "1/25",
+            "test_R_S": "0/26"
+          },
+          "temporal": {
+            "gate": "STOP",
+            "train_R_S": "11/2148",
+            "val_R_S": "0/1479",
+            "test_R_S": "1/1709"
+          }
+        },
+        "reason": "Only 12 minority-class (R) isolates overall (random=10/3733/0/802/2/801). Stop supervised 5-model training for this antibiotic on this cohort."
+      },
+      "azithromycin": {
+        "track": "Track B: Grad Lab US GISP (custom caller)",
+        "status": "READY_WITH_CAUTION",
+        "usable": 5348,
+        "R": 717,
+        "S": 4631,
+        "minority_class": "R",
+        "minority_count": 717,
+        "resistant_pct": 13.41,
+        "per_split_gates": {
+          "random": {
+            "gate": "READY",
+            "train_R_S": "517/3226",
+            "val_R_S": "100/702",
+            "test_R_S": "100/703"
+          },
+          "lineage_held_out": {
+            "gate": "STOP",
+            "train_R_S": "17/380",
+            "val_R_S": "3/23",
+            "test_R_S": "0/26"
+          },
+          "temporal": {
+            "gate": "READY",
+            "train_R_S": "550/1609",
+            "val_R_S": "66/1413",
+            "test_R_S": "101/1609"
+          }
+        },
+        "reason": "5348 usable isolates (717 R / 4631 S, 13.41% R). Per-split gates: random=READY, lineage_held_out=STOP, temporal=READY. Classical baselines & regularized deep models are viable on passing splits; interpret STOP/CAUTION splits honestly (clonal/temporal rarity)."
+      },
+      "ciprofloxacin": {
+        "track": "Track B: Grad Lab US GISP (custom caller)",
+        "status": "READY_WITH_CAUTION",
+        "usable": 4699,
+        "R": 1894,
+        "S": 2805,
+        "minority_class": "R",
+        "minority_count": 1894,
+        "resistant_pct": 40.31,
+        "per_split_gates": {
+          "random": {
+            "gate": "READY",
+            "train_R_S": "1311/1963",
+            "val_R_S": "285/415",
+            "test_R_S": "298/427"
+          },
+          "lineage_held_out": {
+            "gate": "STOP",
+            "train_R_S": "397/0",
+            "val_R_S": "26/0",
+            "test_R_S": "26/0"
+          },
+          "temporal": {
+            "gate": "READY",
+            "train_R_S": "740/770",
+            "val_R_S": "510/969",
+            "test_R_S": "644/1066"
+          }
+        },
+        "reason": "4699 usable isolates (1894 R / 2805 S, 40.31% R). Per-split gates: random=READY, lineage_held_out=STOP, temporal=READY. Classical baselines & regularized deep models are viable on passing splits; interpret STOP/CAUTION splits honestly (clonal/temporal rarity)."
+      }
+    }
+  }
+}

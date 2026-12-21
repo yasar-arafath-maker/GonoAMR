@@ -1,0 +1,75 @@
+{
+  "split_type": "temporal",
+  "sizes": {
+    "train": 1054,
+    "val": 2374,
+    "test": 1932,
+    "total": 5360
+  },
+  "duplicate_isolate_id_overlap": 0,
+  "duplicate_sample_accession_overlap": 0,
+  "lineage_group_overlap": 0,
+  "year_ranges": {
+    "train": "2013-2013",
+    "val": "2018-2018",
+    "test": "2020-2020"
+  },
+  "temporal_strictly_ordered": true,
+  "leakage_free": true,
+  "class_distribution": {
+    "train": {
+      "ceftriaxone": {
+        "R": 0,
+        "S": 1054,
+        "usable": 1054
+      },
+      "azithromycin": {
+        "R": 15,
+        "S": 733,
+        "usable": 748
+      },
+      "ciprofloxacin": {
+        "R": 341,
+        "S": 379,
+        "usable": 720
+      }
+    },
+    "val": {
+      "ceftriaxone": {
+        "R": 1,
+        "S": 2373,
+        "usable": 2374
+      },
+      "azithromycin": {
+        "R": 190,
+        "S": 2184,
+        "usable": 2374
+      },
+      "ciprofloxacin": {
+        "R": 1144,
+        "S": 1229,
+        "usable": 2373
+      }
+    },
+    "test": {
+      "ceftriaxone": {
+        "R": 1,
+        "S": 1931,
+        "usable": 1932
+      },
+      "azithromycin": {
+        "R": 181,
+        "S": 1751,
+        "usable": 1932
+      },
+      "ciprofloxacin": {
+        "R": 1120,
+        "S": 812,
+        "usable": 1932
+      }
+    }
+  },
+  "excluded_missing_split_key": 0,
+  "note": "Euro-GASP multi-drug forward-time split: train=2013 (PRJEB9227), val=2018 (PRJEB34068), test=2020 (PRJEB58139).",
+  "seed": 42
+}

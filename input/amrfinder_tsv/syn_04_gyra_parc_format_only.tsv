@@ -1,0 +1,3 @@
+Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	% Coverage of reference sequence	% Identity to reference sequence
+NA	SYN_04_contig_1	65	2600	+	gyrA	gyrA_S91F_FORMAT_ONLY	plus	AMR	POINT	QUINOLONE	CIPROFLOXACIN	POINTX	100.0	99.7
+NA	SYN_04_contig_1	2700	4900	+	parC	parC_S87R_FORMAT_ONLY	plus	AMR	POINT	QUINOLONE	CIPROFLOXACIN	POINTX	99.8	99.2

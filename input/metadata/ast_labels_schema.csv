@@ -1,0 +1,7 @@
+isolate_id,ceftriaxone_ast,azithromycin_ast,ciprofloxacin_ast,ceftriaxone_mic,azithromycin_mic,ciprofloxacin_mic,label_source
+syn_01_baseline_multi_contig,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO
+syn_02_pena_mtrr_screen_motif,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO
+syn_03_23s_rrna_screen_motif,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO
+syn_04_gyra_parc_screen_motif,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO
+syn_05_multi_determinant_panel,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO
+syn_06_gc_length_fragmented_warn,NA,NA,NA,,,,UNLABELLED_SYNTHETIC_DEMO

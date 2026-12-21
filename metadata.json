@@ -1,0 +1,6 @@
+{
+  "name": "GonoAMR Hybrid — Genomic AMR Research Platform",
+  "description": "Hybrid Transformer-Graph antimicrobial resistance prediction research platform for Neisseria gonorrhoeae (ceftriaxone, azithromycin, ciprofloxacin).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

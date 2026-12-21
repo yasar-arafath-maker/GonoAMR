@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-canvas: #f6f8fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef2f6;
+  --color-border-hairline: #d8e0e8;
+  --color-ink: #0f172a;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #526071;
+  --color-accent: #0b5c6e;
+  --color-accent-hover: #084756;
+  --color-accent-soft: #e6f2f5;
+  --color-resistant: #b42318;
+  --color-resistant-bg: #fef3f2;
+  --color-susceptible: #067647;
+  --color-susceptible-bg: #ecfdf3;
+  --color-warning: #b54708;
+  --color-warning-bg: #fffaeb;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for wide scientific tables */
+.scientific-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.scientific-scroll::-webkit-scrollbar-track {
+  background: #eef2f6;
+}
+
+.scientific-scroll::-webkit-scrollbar-thumb {
+  background: #b8c4d0;
+  border-radius: 4px;
+}
+
+.scientific-scroll::-webkit-scrollbar-thumb:hover {
+  background: #8b9bb0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

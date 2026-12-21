@@ -1,0 +1,75 @@
+{
+  "split_type": "temporal",
+  "sizes": {
+    "train": 3441,
+    "val": 1991,
+    "test": 127,
+    "total": 5559
+  },
+  "duplicate_isolate_id_overlap": 0,
+  "duplicate_sample_accession_overlap": 0,
+  "lineage_group_overlap": 0,
+  "year_ranges": {
+    "train": "2013-2018",
+    "val": "2019-2020",
+    "test": "2021-2024"
+  },
+  "temporal_strictly_ordered": true,
+  "leakage_free": true,
+  "class_distribution": {
+    "train": {
+      "ceftriaxone": {
+        "R": 14,
+        "S": 3427,
+        "usable": 3441
+      },
+      "azithromycin": {
+        "R": 205,
+        "S": 2917,
+        "usable": 3122
+      },
+      "ciprofloxacin": {
+        "R": 1485,
+        "S": 1608,
+        "usable": 3093
+      }
+    },
+    "val": {
+      "ceftriaxone": {
+        "R": 53,
+        "S": 1938,
+        "usable": 1991
+      },
+      "azithromycin": {
+        "R": 181,
+        "S": 1751,
+        "usable": 1932
+      },
+      "ciprofloxacin": {
+        "R": 1120,
+        "S": 812,
+        "usable": 1932
+      }
+    },
+    "test": {
+      "ceftriaxone": {
+        "R": 115,
+        "S": 12,
+        "usable": 127
+      },
+      "azithromycin": {
+        "R": 0,
+        "S": 0,
+        "usable": 0
+      },
+      "ciprofloxacin": {
+        "R": 0,
+        "S": 0,
+        "usable": 0
+      }
+    }
+  },
+  "excluded_missing_split_key": 61,
+  "note": "CRO-only forward-time split: train<=2018, val=2019-2020, test=2021-2024 (heavily R-enriched ngono_cro cohort; AZM/CIP NA in test).",
+  "seed": 42
+}

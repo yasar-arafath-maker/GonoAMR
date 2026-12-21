@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-server/
+backend/
+storage/
+data/
+checkpoints/
+runs/
+amrfinder_db/
+.git/
+.gitignore
+.env
+.env.*
+!.env.docker.example
+.playwright-cli/
+*.log
+*.md

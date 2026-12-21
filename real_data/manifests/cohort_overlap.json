@@ -1,0 +1,52 @@
+{
+  "bioproject_match_matrix": {
+    "PRJNA317462": {
+      "ena_runs": 32209,
+      "track_a_amrgen": 0,
+      "track_b_gradlab": 4169,
+      "yahara2021": 0
+    },
+    "PRJDB6496": {
+      "ena_runs": 206,
+      "track_a_amrgen": 0,
+      "track_b_gradlab": 0,
+      "yahara2021": 115
+    },
+    "PRJEB34068": {
+      "ena_runs": 2374,
+      "track_a_amrgen": 2374,
+      "track_b_gradlab": 0,
+      "yahara2021": 0
+    },
+    "PRJEB17738": {
+      "ena_runs": 94,
+      "track_a_amrgen": 0,
+      "track_b_gradlab": 0,
+      "yahara2021": 10
+    },
+    "PRJEB2999": {
+      "ena_runs": 196,
+      "track_a_amrgen": 0,
+      "track_b_gradlab": 182,
+      "yahara2021": 108
+    },
+    "PRJEB9227": {
+      "ena_runs": 1097,
+      "track_a_amrgen": 1054,
+      "track_b_gradlab": 0,
+      "yahara2021": 213
+    },
+    "PRJEB58139": {
+      "ena_runs": 1932,
+      "track_a_amrgen": 1932,
+      "track_b_gradlab": 0,
+      "yahara2021": 0
+    }
+  },
+  "track_a_vs_track_b_overlap": 0,
+  "yahara2021_vs_tracks": {
+    "yahara_total": 1260,
+    "overlap_track_a": 212,
+    "overlap_track_b": 449
+  }
+}

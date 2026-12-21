@@ -1,0 +1,70 @@
+name: gonoamr-hybrid
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: gonoamr-backend
+    ports:
+      - "8001:8001"
+    mem_limit: 2816m
+    environment:
+      DATA_DIR: /storage/data
+      CHECKPOINT_DIR: /storage/checkpoints
+      RUNS_DIR: /storage/runs
+      AMRFINDER_DB: /storage/amrfinder_db
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+      TORCH_NUM_THREADS: "2"
+      MALLOC_ARENA_MAX: "2"
+      ML_N_JOBS: "2"
+    volumes:
+      - ${GONOAMR_DATA_ROOT:-./storage}/data:/storage/data
+      - ${GONOAMR_DATA_ROOT:-./storage}/checkpoints:/storage/checkpoints
+      - ${GONOAMR_DATA_ROOT:-./storage}/runs:/storage/runs
+      - ${GONOAMR_DATA_ROOT:-./storage}/amrfinder_db:/storage/amrfinder_db
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import json,sys,urllib.request; d=json.loads(urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=4).read()); sys.exit(0 if d.get('service')=='gonoamr-hybrid-backend' else 1)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 25s
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gonoamr-frontend
+    ports:
+      - "3000:3000"
+    mem_limit: 512m
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      PYTHON_BACKEND_URL: http://backend:8001
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api/status').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped

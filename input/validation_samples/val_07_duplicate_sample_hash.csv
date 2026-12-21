@@ -1,0 +1,5 @@
+isolate_id,year,lineage_mlst,accession,sequence_hash,ceftriaxone_ast,azithromycin_ast,ciprofloxacin_ast
+VAL_DUP_01,2020,ST-SYN-A,SYNTHETIC_ONLY,7305c99a18d5205ab095d6945f47547ce85f5e06c0a6ab0ab74ad3ccf95ee2ac,NA,NA,NA
+VAL_DUP_02,2021,ST-SYN-B,SYNTHETIC_ONLY,7305c99a18d5205ab095d6945f47547ce85f5e06c0a6ab0ab74ad3ccf95ee2ac,NA,NA,NA
+VAL_DUP_03,2022,ST-SYN-C,SYNTHETIC_ONLY,synthetic_hash_unique_03,NA,NA,NA
+VAL_DUP_04,2023,ST-SYN-D,SYNTHETIC_ONLY,synthetic_hash_unique_04,NA,NA,NA

@@ -1,0 +1,5 @@
+isolate_id,year,lineage_mlst,accession,sequence_hash,ceftriaxone_ast,azithromycin_ast,ciprofloxacin_ast,ceftriaxone_mic,azithromycin_mic,ciprofloxacin_mic
+VAL_INC_01,2020,ST-SYN-1,SYNTHETIC_ONLY,syn_h_inc_01,NA,NA,NA,>0.032,NA,0.06
+VAL_INC_02,2021,ST-SYN-2,SYNTHETIC_ONLY,syn_h_inc_02,NA,NA,NA,<=0.016,>0.5,NA
+VAL_INC_03,2022,ST-SYN-3,SYNTHETIC_ONLY,syn_h_inc_03,NA,NA,NA,NA,NA,0.125
+VAL_INC_04,2023,ST-SYN-4,SYNTHETIC_ONLY,syn_h_inc_04,NA,NA,NA,0.25,2,NA

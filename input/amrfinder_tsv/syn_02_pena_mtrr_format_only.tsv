@@ -1,0 +1,3 @@
+Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	% Coverage of reference sequence	% Identity to reference sequence
+NA	SYN_02_contig_1	65	1860	+	penA	penA_mosaic_FORMAT_ONLY	plus	AMR	ALLELE	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	100.0	99.0
+NA	SYN_02_contig_1	2100	2150	+	mtrR	mtrR_promoter_FORMAT_ONLY	plus	AMR	POINT	EFFLUX	MACROLIDE	POINTX	100.0	100.0

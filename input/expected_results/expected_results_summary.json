@@ -1,0 +1,184 @@
+{
+  "generatedAt": "2026-12-20T08:55:00Z",
+  "modelsTrained": false,
+  "checkpointsPresent": false,
+  "disclaimer": "All cases in input/ are synthetic or format-validation fixtures. No real clinical isolates, laboratory AST labels, probabilities, or accuracies are fabricated. ML predictions remain NOT AVAILABLE until real trained checkpoints exist.",
+  "cases": [
+    {
+      "case_id": "CASE_01",
+      "file_path": "input/fasta/syn_01_baseline_multi_contig.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "Valid multi-contig baseline",
+      "expected_validation": "PASS syntax / FAIL genome_size (tiny fixture)",
+      "expected_preprocessing": "0 screen motifs detected",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_02",
+      "file_path": "input/fasta/syn_02_pena_mtrr_screen_motif.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "penA + mtrR motif preview",
+      "expected_validation": "PASS syntax / FAIL genome_size (tiny fixture)",
+      "expected_preprocessing": "2 browser screen motifs: penA, mtrR (preview only)",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_03",
+      "file_path": "input/fasta/syn_03_23s_rrna_screen_motif.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "23S rRNA motif preview",
+      "expected_validation": "PASS syntax / FAIL genome_size (tiny fixture)",
+      "expected_preprocessing": "1 browser screen motif: 23S rRNA (preview only)",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_04",
+      "file_path": "input/fasta/syn_04_gyra_parc_screen_motif.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "gyrA + parC motif preview",
+      "expected_validation": "PASS syntax / FAIL genome_size (tiny fixture)",
+      "expected_preprocessing": "2 browser screen motifs: gyrA, parC (preview only)",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_05",
+      "file_path": "input/fasta/syn_05_multi_determinant_panel.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "All 7 browser screen motifs",
+      "expected_validation": "PASS syntax / FAIL genome_size (tiny fixture)",
+      "expected_preprocessing": "7 browser screen motifs across 2 contigs (preview only)",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_06",
+      "file_path": "input/fasta/syn_06_gc_length_fragmented_warn.fasta",
+      "format": "FASTA",
+      "category": "synthetic_demo",
+      "description": "High GC + fragmented short contigs",
+      "expected_validation": "FAIL GC% (>58%) & length (<1 Mb)",
+      "expected_preprocessing": "0 screen motifs; QC flags elevated GC%",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_07",
+      "file_path": "input/validation_samples/val_01_empty_file.fasta",
+      "format": "FASTA",
+      "category": "validation_edge",
+      "description": "Empty file input",
+      "expected_validation": "ERROR: FASTA file is empty (HTTP 400 on backend)",
+      "expected_preprocessing": "Skipped \u2014 rejected at validation",
+      "expected_ml_prediction": "NOT AVAILABLE (invalid input)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_08",
+      "file_path": "input/validation_samples/val_02_missing_header_invalid.fasta",
+      "format": "FASTA",
+      "category": "validation_edge",
+      "description": "Sequence missing '>' header",
+      "expected_validation": "ERROR: must begin with '>' header (HTTP 400)",
+      "expected_preprocessing": "Skipped \u2014 rejected at validation",
+      "expected_ml_prediction": "NOT AVAILABLE (invalid input)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_09",
+      "file_path": "input/validation_samples/val_03_header_only_empty_seq.fasta",
+      "format": "FASTA",
+      "category": "validation_edge",
+      "description": "Header present, 0 bp sequence",
+      "expected_validation": "ERROR: sequences are empty (HTTP 400)",
+      "expected_preprocessing": "Skipped \u2014 rejected at validation",
+      "expected_ml_prediction": "NOT AVAILABLE (invalid input)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_10",
+      "file_path": "input/validation_samples/val_04_invalid_non_iupac_chars.fasta",
+      "format": "FASTA",
+      "category": "validation_edge",
+      "description": "Digits/symbols/non-IUPAC chars",
+      "expected_validation": "WARN/FAIL alphabet integrity (invalidCharCount > 0)",
+      "expected_preprocessing": "Flagged as invalid nucleotide alphabet",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_11",
+      "file_path": "input/validation_samples/val_05_high_ambiguous_iupac_n.fasta",
+      "format": "FASTA",
+      "category": "validation_edge",
+      "description": "High ambiguous N/IUPAC base %",
+      "expected_validation": "FAIL ambiguous bases (>5.0%)",
+      "expected_preprocessing": "Flagged: degrades allele calling quality",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_12",
+      "file_path": "input/validation_samples/val_06_missing_metadata_cols.csv",
+      "format": "CSV",
+      "category": "validation_edge",
+      "description": "Missing isolate_id & AST columns",
+      "expected_validation": "ERROR: Missing required column: isolate_id",
+      "expected_preprocessing": "Rejected by Dataset Manager & dataset_prep.py",
+      "expected_ml_prediction": "NOT AVAILABLE (schema error)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_13",
+      "file_path": "input/validation_samples/val_07_duplicate_sample_hash.csv",
+      "format": "CSV",
+      "category": "validation_edge",
+      "description": "Duplicate SHA-256 sequence hash",
+      "expected_validation": "AUDIT FLAG: duplicateHashes = 1 (deduplicated)",
+      "expected_preprocessing": "Duplicates removed prior to train/val/test split",
+      "expected_ml_prediction": "NOT AVAILABLE (unlabelled NA)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_14",
+      "file_path": "input/validation_samples/val_08_missing_ast_labels.csv",
+      "format": "CSV",
+      "category": "validation_edge",
+      "description": "All AST labels set to NA",
+      "expected_validation": "Valid CSV schema; 0 R/S labels per drug",
+      "expected_preprocessing": "Cannot train models without R/S labels",
+      "expected_ml_prediction": "NOT AVAILABLE (no labels)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_15",
+      "file_path": "input/validation_samples/val_09_incomplete_evidence_partial_mic.csv",
+      "format": "CSV",
+      "category": "validation_edge",
+      "description": "Partial MIC with ambiguous '>' bounds",
+      "expected_validation": "EUCAST parser maps ambiguous '>'/'<' bounds to NA",
+      "expected_preprocessing": "Only unambiguous MICs convert with --derive-ast-from-mic",
+      "expected_ml_prediction": "NOT AVAILABLE (no trained checkpoint)",
+      "is_real_biological_data": "false"
+    },
+    {
+      "case_id": "CASE_16",
+      "file_path": "input/validation_samples/val_10_unsupported_file_extension.txt",
+      "format": "TXT",
+      "category": "validation_edge",
+      "description": "Unsupported plain text file",
+      "expected_validation": "ERROR: rejected by file picker / FASTA parser",
+      "expected_preprocessing": "Skipped \u2014 unsupported format",
+      "expected_ml_prediction": "NOT AVAILABLE (invalid input)",
+      "is_real_biological_data": "false"
+    }
+  ]
+}

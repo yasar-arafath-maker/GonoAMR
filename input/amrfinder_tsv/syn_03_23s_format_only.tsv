@@ -1,0 +1,2 @@
+Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	% Coverage of reference sequence	% Identity to reference sequence
+NA	SYN_03_contig_1	65	2900	+	23S	23S_rRNA_FORMAT_ONLY	plus	AMR	POINT	MACROLIDE	AZITHROMYCIN	POINTN	99.5	99.8

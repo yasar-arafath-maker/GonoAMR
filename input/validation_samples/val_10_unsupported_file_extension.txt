@@ -1,0 +1,2 @@
+This plain text document is intentionally not a FASTA, CSV, or TSV file.
+Use it to verify file-extension and format rejection behaviour.

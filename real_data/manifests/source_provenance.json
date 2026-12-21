@@ -1,0 +1,332 @@
+{
+  "generated_at_utc": "2026-12-20T17:13:08.444110+00:00",
+  "sources": {
+    "ena_bioprojects": {
+      "base_url": "https://www.ebi.ac.uk/ena/portal/api/filereport",
+      "licence": "INSDC open public archive (ENA/NCBI/DDBJ; unrestricted metadata reuse with attribution)",
+      "accessions": [
+        "PRJNA317462",
+        "PRJDB6496",
+        "PRJEB34068",
+        "PRJEB17738",
+        "PRJEB2999",
+        "PRJEB9227",
+        "PRJEB58139"
+      ]
+    },
+    "amrgen": {
+      "repo_url": "https://github.com/AMRverse/AMRgen",
+      "licence": "GPL-3.0",
+      "genotype_caller": "NCBI AMRFinderPlus v4.0.23 (DB 2025-03-25.1)",
+      "citations": [
+        "Euro-GASP 2013 (PRJEB9227): Harris et al. (2018) doi:10.1016/S1473-3099(18)30225-1",
+        "Euro-GASP 2018 (PRJEB34068): Sanchez-Buso et al. (2022) doi:10.1016/S2666-5247(22)00044-1",
+        "Euro-GASP 2020 (PRJEB58139): Golparian et al. (2024) doi:10.1016/S2666-5247(23)00370-1",
+        "ngono_cro: Golparian (2024), van der Veen (2026) doi:10.1093/cid/ciaf530, Fifer (2024) doi:10.1093/jac/dkae369, Unemo (2024) doi:10.1093/jac/dkae176, Day (2022) doi:10.2807/1560-7917.ES.2022.27.46.2200803"
+      ]
+    },
+    "gradlab_gc_amr_lineages": {
+      "repo_url": "https://github.com/gradlab/GC_AMR_Lineages",
+      "licence": "GPL-3.0",
+      "genotype_caller": "gradlab_custom_pipeline (Snakemake allele/indel/rRNA caller; NOT AMRFinderPlus)",
+      "citations": [
+        "Grad2014_2016, Thomas2019, Gernert2020, Reimche2021, Reimche2023 (US CDC GISP cohorts)"
+      ]
+    },
+    "yahara2021": {
+      "article_doi": "10.1186/s13073-021-00860-8",
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13073-021-00860-8/MediaObjects/",
+      "licence": "CC-BY-4.0 (BMC Genome Medicine open access)",
+      "citations": [
+        "Yahara et al. (2021) Genome Medicine 13:57"
+      ]
+    },
+    "nature_sensityper": {
+      "article_doi": "10.1038/s41467-026-79037-z",
+      "repo_url": "https://github.com/leosanbu/sensityper",
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-79037-z/MediaObjects/",
+      "licence": "CC-BY-4.0 (article/supplementary data); GPL-3.0 (sensityper software)",
+      "citations": [
+        "Golparian, Sanchez-Buso & Unemo (2026) Nature Communications"
+      ]
+    }
+  },
+  "raw_files_count": 55,
+  "raw_files": [
+    {
+      "path": "raw/amrgen/DESCRIPTION",
+      "bytes": 3392,
+      "sha256": "44fc716ff003cf78bf55a64f8553293d5b476a42073b09c15456b7f91a569481"
+    },
+    {
+      "path": "raw/amrgen/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "raw/amrgen/NeisseriaGonoExamples.Rmd",
+      "bytes": 31297,
+      "sha256": "cacd125e00d8d9d8743aab4d36bacfb2079f015ed5cc4b82bbce17cb9cbf8b66"
+    },
+    {
+      "path": "raw/amrgen/Ngono_azm_comparison.tsv",
+      "bytes": 240,
+      "sha256": "60e50f42099423bc3915c9c51d9d0c4eb57978ade9c2f29bd3bf7e1adfc68f69"
+    },
+    {
+      "path": "raw/amrgen/Ngono_cip_comparison.tsv",
+      "bytes": 254,
+      "sha256": "d24f3fbf61280b2adf8887013bc6b5c8be801102d50ec7a82269322cd37739c6"
+    },
+    {
+      "path": "raw/amrgen/Ngono_cro_comparison.tsv",
+      "bytes": 182,
+      "sha256": "818d414489461702b826673d6e0f9a698e7e6801f52cdb75d30b2808f4223587"
+    },
+    {
+      "path": "raw/amrgen/README.md",
+      "bytes": 10560,
+      "sha256": "c5d2af479e0617c4bbddbba524713a505ddabf7f7a9acf0b2fd4eb8fcffdb99c"
+    },
+    {
+      "path": "raw/amrgen/amrfp_drug_classes_agents.tsv",
+      "bytes": 591,
+      "sha256": "2817b04d6d817515a3be546af9ac0655a6d7b93aa7ee5f3661efe35cbb7f2292"
+    },
+    {
+      "path": "raw/amrgen/data.R",
+      "bytes": 49034,
+      "sha256": "a309a7b2a6e3efc75dc76947d3f8321fe90c6ede4af0d8b28717c36beecdf704"
+    },
+    {
+      "path": "raw/amrgen/eurogasps_MICs.tsv.gz",
+      "bytes": 27618,
+      "sha256": "3250c6bc1f369b680ece56080d7765b3d1472f2f7aed4d502d7b874f2850186a"
+    },
+    {
+      "path": "raw/amrgen/eurogasps_amrfp.tsv.gz",
+      "bytes": 806256,
+      "sha256": "2ababd71e4c57b79da1565181897ea056ddef68c5840ebd40930cce97970ac60"
+    },
+    {
+      "path": "raw/amrgen/ngono_cro_geno.tsv.gz",
+      "bytes": 367314,
+      "sha256": "faaf0598f272e899817d3c91823dbb5081bf32c3a0e124d4fb49e00eb16fc674"
+    },
+    {
+      "path": "raw/amrgen/ngono_cro_pheno.tsv.gz",
+      "bytes": 8765,
+      "sha256": "f63e4eb0745b170bfaf4326fa980da7a079fe57d455b5371a0d6837f1c524274"
+    },
+    {
+      "path": "raw/amrgen/prepare_ngonorrhoeae_data.R",
+      "bytes": 2759,
+      "sha256": "3d1f0a2d0d1d781e969efcba102046a2c3f9e862490a085436eed1e5dac7b163"
+    },
+    {
+      "path": "raw/ena/PRJDB6496_read_run.tsv",
+      "bytes": 55845,
+      "sha256": "2d1a4b0acda01e59ae449f540903165db921c21925d523ed14af49173e6d0f64"
+    },
+    {
+      "path": "raw/ena/PRJEB17738_read_run.tsv",
+      "bytes": 43483,
+      "sha256": "1a78fa3edb06b0153c0fd5d5a88632c480c6bab0c4df18bb80740884e9a60d62"
+    },
+    {
+      "path": "raw/ena/PRJEB2999_read_run.tsv",
+      "bytes": 82919,
+      "sha256": "d61b24c9c6cd508e7054f0493ecc60c2e8a468b63f5ae8ba8235711f1d2a42ec"
+    },
+    {
+      "path": "raw/ena/PRJEB34068_read_run.tsv",
+      "bytes": 1098038,
+      "sha256": "d7ed54038aca0101c3f9c687f83e9948cc734161ccc34349b6d7ddda5fddba40"
+    },
+    {
+      "path": "raw/ena/PRJEB58139_read_run.tsv",
+      "bytes": 925670,
+      "sha256": "97d8b9977641378560aa4faad737310d0ebddddaae39fbdfcfb9240d099a7ffc"
+    },
+    {
+      "path": "raw/ena/PRJEB9227_read_run.tsv",
+      "bytes": 477855,
+      "sha256": "013d158e25c32a19259a356883746467b08c1fae47e574a63f42d3603669cca6"
+    },
+    {
+      "path": "raw/ena/PRJNA317462_read_run.tsv",
+      "bytes": 9879856,
+      "sha256": "0fec5c08047179e1330756a924de6f82064a189cd9fe818c3fedf8ff4d6b9965"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJEB45627_read_run.tsv",
+      "bytes": 1876,
+      "sha256": "bc2815e20083e476cdb034c9f8f8982ac99d4f6eefbc6601bc33975acb49c089"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJEB57389_read_run.tsv",
+      "bytes": 1436,
+      "sha256": "50e58e4e283c091c156c25588e65e745f4d2599f1d506f9a67cf6e83ac747140"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJEB76977_read_run.tsv",
+      "bytes": 2193,
+      "sha256": "eaa1ba9cc00e6fb13fac95d40668eb4a4f3fda72b80a6a3ba397fcfb32fdafac"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA1067895_read_run.tsv",
+      "bytes": 6068,
+      "sha256": "813a49081fadbe1bc3451bb59ba41e9b889dfd5c48ca222b210985df2ce319c5"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA1161034_read_run.tsv",
+      "bytes": 11061,
+      "sha256": "9455bd280816d3668e3b94bbe7b11138f22e72ed8297a96af8eb4d7d2645aea9"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA1189294_read_run.tsv",
+      "bytes": 2476,
+      "sha256": "460987342c8adab426fb09e2cc5418cfab2b0b94a9ea2e7544bb8be2e1c6d6b6"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA560592_read_run.tsv",
+      "bytes": 72878,
+      "sha256": "af55678aebfa3f668cb8a6c0cb07cec642ed56d9b14753bdb81983811abb89a0"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA577446_read_run.tsv",
+      "bytes": 552,
+      "sha256": "05ca43f0c96fba904b23be4485f305d2b53ae49ed1c0bed38eb98c0fcd830162"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA776899_read_run.tsv",
+      "bytes": 44882,
+      "sha256": "a64aad447bb001d1e750a6dafcc7275785e6aaab024a169153232f7a20457dcf"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA778600_read_run.tsv",
+      "bytes": 671,
+      "sha256": "51332b200240056ae4b226431862bfd4d3db6b21cadbffc6056d63d07a178971"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA874857_read_run.tsv",
+      "bytes": 633,
+      "sha256": "cc313df545b1df885822191a871ee5f0e6dfb823794c879f7458f88ee928ada3"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA909328_read_run.tsv",
+      "bytes": 15226,
+      "sha256": "f472b6a297d777c0461695ad316fe6b55180dfbe7f4004a4bd2e571e0baed27c"
+    },
+    {
+      "path": "raw/ena/ngono_cro/PRJNA957547_read_run.tsv",
+      "bytes": 1420,
+      "sha256": "ca794ffc5da84e47332829e28e06a07043d1e25db598223f78de1affae726c13"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/2024-02-28_gc_resistance_alleles.tsv",
+      "bytes": 341693,
+      "sha256": "63c96862c3f10009d7b6d1800b2efc7786b49e76f83e403ee69f9256d37aa6a5"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/LICENSE",
+      "bytes": 35129,
+      "sha256": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/Ng-Combined-Metadata.txt",
+      "bytes": 1102952,
+      "sha256": "cfd925d3a4d3a84a48597af71162cf606895a21b828e7396c0bb1bb2d7d76eeb"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/README.md",
+      "bytes": 5686,
+      "sha256": "c34eeee01a5869ff7a3c89f19b41e8054c795f525dca9979c28c751840479b58"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/gc_penA.txt",
+      "bytes": 99326,
+      "sha256": "72b88fc17f288615809539e47af6af9454e9690042eebbf3d6d6eeccadec95d1"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/mic_clean.csv",
+      "bytes": 226267,
+      "sha256": "fd640460cfe8f369dbc80335e9080e93a3623b58a4fe4b83a7fdeaa961df81eb"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/mtr_alleles.tsv",
+      "bytes": 323854,
+      "sha256": "16055bbe1e6d2d93aff44545b4ffab9842dcdf0b1356018bc6ecd93849dce160"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/rRNA_allele_summary_grad.txt",
+      "bytes": 23328,
+      "sha256": "3b422b10c7299266b08f5cc1a19aa0a427d4d84f78e598766833b0699600e219"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/rRNA_allele_summary_rest.txt",
+      "bytes": 92225,
+      "sha256": "6d726a72f27ee2e8e72a21b1af06b5a9bd1c698bdb09a1c0ed6012cb9094990c"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/resistance_gene_presence_absence.tsv",
+      "bytes": 102417,
+      "sha256": "75c7389e7696719690558a3df401b627abf1440d4258f81b99adcb72a2861883"
+    },
+    {
+      "path": "raw/gradlab_gc_amr_lineages/resistance_inframe_indels.tsv",
+      "bytes": 118587,
+      "sha256": "ba90bf54dbcf0f2eafbd2554db1b2926ec4832da73e9273bfca86ac9f98b47a8"
+    },
+    {
+      "path": "raw/nature_sensityper/41467_2026_79037_MOESM3_ESM.xlsx",
+      "bytes": 27890,
+      "sha256": "02c6dcb57f3d3c76d5b26f0837b91d6c8ed36ccc9e89ead07873a81dca174a0c"
+    },
+    {
+      "path": "raw/nature_sensityper/41467_2026_79037_MOESM6_ESM.xlsx",
+      "bytes": 21485,
+      "sha256": "dd76c19e766944a5cb43070406c20ead6933b7ca54dd84a85b601519988dbb22"
+    },
+    {
+      "path": "raw/sensityper/.zenodo.json",
+      "bytes": 1024,
+      "sha256": "499a9bd0d28f5fe855751f124ffd336e29972cc9ec61aeeec80f4047adb042b3"
+    },
+    {
+      "path": "raw/sensityper/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "raw/sensityper/README.md",
+      "bytes": 24772,
+      "sha256": "b5fb1ea360db6113613f20a528e38c28b553ee6f6e087089e29f494c9eadfb9b"
+    },
+    {
+      "path": "raw/sensityper/metrics.md",
+      "bytes": 11686,
+      "sha256": "f6e0c093c26b376e4cffce5ec928249a2c7ce60f349a28f4a1b9a828622b5f8c"
+    },
+    {
+      "path": "raw/sensityper/who-vignette.md",
+      "bytes": 20802,
+      "sha256": "7b847cba6d5995394dbf877de0e5109714f2977990df692ecd9b187f1f9fe89f"
+    },
+    {
+      "path": "raw/yahara2021/13073_2021_860_MOESM2_ESM.xlsx",
+      "bytes": 204030,
+      "sha256": "5cc9b26a45fc14009485384c5b62ec1b60765b533fe1a62284f2d781f8605604"
+    },
+    {
+      "path": "raw/yahara2021/13073_2021_860_MOESM3_ESM.xlsx",
+      "bytes": 36214,
+      "sha256": "994f18c1b0c923ff9afbf7c4e88f666dc0ea7e1f7869850a3a10626852f94bf3"
+    },
+    {
+      "path": "raw/yahara2021/13073_2021_860_MOESM4_ESM.xlsx",
+      "bytes": 24007,
+      "sha256": "00e9c38ef8592bb36844351804074e28b7f97a8ac0397b19c9e9ef52733ee076"
+    }
+  ]
+}
